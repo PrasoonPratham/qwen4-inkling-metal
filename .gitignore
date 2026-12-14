@@ -1,0 +1,23 @@
+# Model weights & checkpoints
+model/
+*.safetensors
+*.gguf
+*.bin
+*.pt
+*.pth
+*.onnx
+
+# Build artifacts
+build/
+inkling/build/
+*.o
+*.a
+*.air
+*.metallib
+
+# OS & Editor & Python caches
+.DS_Store
+__pycache__/
+*.pyc
+.vscode/
+.idea/
